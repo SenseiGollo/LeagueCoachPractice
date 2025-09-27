@@ -2,6 +2,7 @@ import psycopg2
 import os
 from dotenv import load_dotenv
 
+#test database connection
 load_dotenv()
 DATABASE_URL = os.getenv("DATABASE_URL")
 
